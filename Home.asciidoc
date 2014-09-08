@@ -8,7 +8,7 @@ Here you find the instructions in how to use the OASP DocGen tool.
 == Features
 With DocGen we can
 
-* maintain our documentation on github wiki as individual pages using http://www.methods.co.nz/asciidoc[asciidoc] based on our xref:guidelines[].
+* maintain our documentation on github wiki as individual pages using http://www.methods.co.nz/asciidoc[asciidoc] based on our xref:guidelines[guidelines].
 * generate a single and self-contained document as +PDF+, +ePub+ or +HTML+ from it
 * convert wiki links into document internal links
 * have a single table of contents per complete document as well as per wiki page

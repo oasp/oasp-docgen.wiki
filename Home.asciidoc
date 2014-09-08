@@ -3,25 +3,13 @@ toc::[]
 
 = OASP Documentation Generator
 
-Here you find the instructions in how to generate the OASP documentation via our little DocGen tool.
-
-== Tooling
-Our DocGen tool is technically based on the following tools:
-
-* http://maven.apache.org[maven]
-* http://asciidoctor.org[asciidoctor]
-** via http://asciidoctor.org/docs/asciidoctor-maven-plugin[asciidoctor-maven-plugin]
-* http://www.docbook.org[docbook]
-** via http://docbkx-tools.sourceforge.net/docbkx-maven-plugin/plugin-info.html[docbkx-maven-plugin]
-** using http://docbook.sourceforge.net/release/xsl/current[docbook XSL distribution]
-* http://ant.apache.org[ant]
-** via http://maven.apache.org/plugins/maven-antrun-plugin[maven-antrun-plugin]
+Here you find the instructions in how to use the OASP DocGen tool.
 
 == Features
 With DocGen we can
 
-* maintain our documentation on github wiki as individual pages using http://www.methods.co.nz/asciidoc[asciidoc].
-* generate a single and self-contained document as +PDF+, +ePub+ or +HTML+
+* maintain our documentation on github wiki as individual pages using http://www.methods.co.nz/asciidoc[asciidoc] based on our xref:guidelines[].
+* generate a single and self-contained document as +PDF+, +ePub+ or +HTML+ from it
 * convert wiki links into document internal links
 * have a single table of contents per complete document as well as per wiki page
 
@@ -41,3 +29,58 @@ Where +<documentation>+ is one of:
 * +cobigen+ for https://github.com/oasp/tools-cobigen/wiki/CobiGen[CobiGen]
 
 Then you will find the result in +target/generated-docs/+.
+
+== Guidelines
+Therefore we follow these guidelines:
+
+* The collection of wiki pages build the documentation of the OASP4J. 
+* For the wiki usage we link (important) pages in the sidebar for navigation.
+* We use http://www.methods.co.nz/asciidoc/[AsciiDoc] for all wiki pages. This is not the default on github. Always switch +Edit mode+ to +AsciiDoc+ when creating new wiki pages.
+* For help on the syntax consult the http://asciidoctor.org/docs/asciidoc-writers-guide/[writers guide] and the http://powerman.name/doc/asciidoc[cheatsheet]
+* We start every page with the following skeleton/template:
++
+[source,asciidoc]
+--------
+:toc:
+toc::[]
+= Title
+
+Your content
+--------
++
+* Wiki pages belong to categories that are also reflected by a naming convention
+** +coding-*+ is used for pages about general aspects to development and writing code.
+** +guide-*+ is used for pages that act as a guide to a specific topic. It describes what to do and how to do it for that topic from the perspective of a developer.
+** +alternative-*+ is used for pages that are not part of the suggested standard but are commonly used or popular alternatives to a proposed standard solution. Such page explains how to use such an alternative solution.
+** +architecutre+ is reserved for the architecture documentation.
+** +introduction-*+ is used for pages that are part of the introduction into the OASP documentation (motivation and general goals).
+** +oasp-*+ is used for pages that are about the OASP(4J) itself and will not be part of the official documentation.
+** +tutorial-*+ is used for pages that are part of the tutorial (a separate and self-contained documentation).
+* To include images you need to follow this rules:
+** The best choice for high quality rendering is +SVG+. As this wiki does not create mimetypes you have to 
+put the image on the http://oasp.github.io/[project homepage] - so for OASP4J technically https://github.com/oasp/oasp.github.io/tree/master/oasp4j/images[here].
+** You have to set the size so it gets properly rendered in the PDF. The width value to make it fit properly on the PDF page is +450+:
++
+[source,asciidoc]
+--------
+.Image Title
+image::http://oasp.github.io/oasp4j/images/MyImage.svg["alt-text", width="450", link="http://oasp.github.io/oasp4j/images/MyImage.svg"]
+--------
++
+* In order to make internal links work both in wiki as well as in generated documentation (PDF, ePub, HTML) you need to stick to this rules:
+** Do not use special characters (dot, ampersand, etc.) in section titles (use plain text e.g. "My Section")
+** If you link to a section, you simply use the section title in lower case with hyphens instead of spaces (e.g. "my-section"). Within the same wiki page you use +xref+ (e.g. +\xref:my-section[link title]+) and between wiki pages you use +link+ (e.g. +\link:guide-my-topic#my-section[link title]+).
+** In case you want to reference the top-level section of a wiki page you need to use +link+ without a section reference (e.g. +\link:guide-my-topic[link title]+) and NOT +xref+ even if you place the link within the same wiki page.
+** From wiki pages included in the generated documentation (all official parts such as guides) only link to other wiki pages that will also be part of the generated documentation. Otherwise we would produce dead links (e.g. when linking to this page from some guide).
+
+== Tooling
+Our DocGen tool is technically based on the following tools:
+
+* http://maven.apache.org[maven]
+* http://asciidoctor.org[asciidoctor]
+** via http://asciidoctor.org/docs/asciidoctor-maven-plugin[asciidoctor-maven-plugin]
+* http://www.docbook.org[docbook]
+** via http://docbkx-tools.sourceforge.net/docbkx-maven-plugin/plugin-info.html[docbkx-maven-plugin]
+** using http://docbook.sourceforge.net/release/xsl/current[docbook XSL distribution]
+* http://ant.apache.org[ant]
+** via http://maven.apache.org/plugins/maven-antrun-plugin[maven-antrun-plugin]

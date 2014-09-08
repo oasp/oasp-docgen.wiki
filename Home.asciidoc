@@ -1,0 +1,43 @@
+:toc:
+toc::[]
+
+= OASP Documentation Generator
+
+Here you find the instructions in how to generate the OASP documentation via our little DocGen tool.
+
+== Tooling
+Our DocGen tool is technically based on the following tools:
+
+* http://maven.apache.org[maven]
+* http://asciidoctor.org[asciidoctor]
+** via http://asciidoctor.org/docs/asciidoctor-maven-plugin[asciidoctor-maven-plugin]
+* http://www.docbook.org[docbook]
+** via http://docbkx-tools.sourceforge.net/docbkx-maven-plugin/plugin-info.html[docbkx-maven-plugin]
+** using http://docbook.sourceforge.net/release/xsl/current[docbook XSL distribution]
+* http://ant.apache.org[ant]
+** via http://maven.apache.org/plugins/maven-antrun-plugin[maven-antrun-plugin]
+
+== Features
+With DocGen we can
+
+* maintain our documentation on github wiki as individual pages using http://www.methods.co.nz/asciidoc[asciidoc].
+* generate a single and self-contained document as +PDF+, +ePub+ or +HTML+
+* convert wiki links into document internal links
+* have a single table of contents per complete document as well as per wiki page
+
+== Usage
+To start the generation manually you need to clone the wiki(s) with the documentation to generate side-by-side with this +oasp-docgen+ repository. Then open a command shell in the checked-out project +oasp-docgen+ and call:
+[source,cmd]
+--------
+mvn clean package -P<documentation>
+--------
+Where +<documentation>+ is one of:
+
+* +oasp4j+ for https://github.com/oasp/oasp4j/wiki/oasp4j[OASP4J] (default if you omit the +-P+ option)
+* +oasp4j-tutorial+ for https://github.com/oasp/oasp4j/wiki/oasp4j-tutorial[OASP4J-Tutorial]
+* +oasp4js+ for https://github.com/oasp/oasp4js/wiki/oasp4js[OASP4JS]
+* +oasp4js-tutorial+ for https://github.com/oasp/oasp4js/wiki/oasp4js-tutorial[OASP4JS-Tutorial]
+* +oasp4j-ide+ for https://github.com/oasp/oasp4j-ide/wiki/oasp4j-ide[OASP4J-IDE]
+* +cobigen+ for https://github.com/oasp/tools-cobigen/wiki/CobiGen[CobiGen]
+
+Then you will find the result in +target/generated-docs/+.

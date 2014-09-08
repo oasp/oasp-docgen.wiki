@@ -31,9 +31,9 @@ Where +<documentation>+ is one of:
 Then you will find the result in +target/generated-docs/+.
 
 == Guidelines
-Therefore we follow these guidelines:
+In order to make DocGen work properly we follow these guidelines:
 
-* The collection of wiki pages build the documentation of the OASP4J. 
+* We maintain the documentation as collection of wiki pages. 
 * For the wiki usage we link (important) pages in the sidebar for navigation.
 * We use http://www.methods.co.nz/asciidoc/[AsciiDoc] for all wiki pages. This is not the default on github. Always switch +Edit mode+ to +AsciiDoc+ when creating new wiki pages.
 * For help on the syntax consult the http://asciidoctor.org/docs/asciidoc-writers-guide/[writers guide] and the http://powerman.name/doc/asciidoc[cheatsheet]
@@ -54,11 +54,11 @@ Your content
 ** +alternative-*+ is used for pages that are not part of the suggested standard but are commonly used or popular alternatives to a proposed standard solution. Such page explains how to use such an alternative solution.
 ** +architecutre+ is reserved for the architecture documentation.
 ** +introduction-*+ is used for pages that are part of the introduction into the OASP documentation (motivation and general goals).
-** +oasp-*+ is used for pages that are about the OASP(4J) itself and will not be part of the official documentation.
+** +oasp-*+ is used for pages that are about the OASP(4X) itself and will not be part of the official documentation.
 ** +tutorial-*+ is used for pages that are part of the tutorial (a separate and self-contained documentation).
 * To include images you need to follow this rules:
-** The best choice for high quality rendering is +SVG+. As this wiki does not create mimetypes you have to 
-put the image on the http://oasp.github.io/[project homepage] - so for OASP4J technically https://github.com/oasp/oasp.github.io/tree/master/oasp4j/images[here].
+** The best choice for high quality rendering is +SVG+. As the wiki does not create mimetypes you have to 
+put the image on the http://oasp.github.io/[project homepage] - so for OASP4J technically https://github.com/oasp/oasp.github.io/tree/master/oasp4j/images[here] and for OASP4JS https://github.com/oasp/oasp.github.io/tree/master/oasp4js/images[here].
 ** You have to set the size so it gets properly rendered in the PDF. The width value to make it fit properly on the PDF page is +450+:
 +
 [source,asciidoc]
@@ -71,7 +71,7 @@ image::http://oasp.github.io/oasp4j/images/MyImage.svg["alt-text", width="450", 
 ** Do not use special characters (dot, ampersand, etc.) in section titles (use plain text e.g. "My Section")
 ** If you link to a section, you simply use the section title in lower case with hyphens instead of spaces (e.g. "my-section"). Within the same wiki page you use +xref+ (e.g. +\xref:my-section[link title]+) and between wiki pages you use +link+ (e.g. +\link:guide-my-topic#my-section[link title]+).
 ** In case you want to reference the top-level section of a wiki page you need to use +link+ without a section reference (e.g. +\link:guide-my-topic[link title]+) and NOT +xref+ even if you place the link within the same wiki page.
-** From wiki pages included in the generated documentation (all official parts such as guides) only link to other wiki pages that will also be part of the generated documentation. Otherwise we would produce dead links (e.g. when linking to this page from some guide).
+** From wiki pages included in the generated documentation (all official parts such as guides) only link to other wiki pages that will also be part of the generated documentation. Otherwise we would produce dead links (e.g. when linking to +oasp-*+ pages from some guide).
 
 == Tooling
 Our DocGen tool is technically based on the following tools:

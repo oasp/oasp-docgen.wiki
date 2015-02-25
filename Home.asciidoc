@@ -72,6 +72,7 @@ image::http://oasp.github.io/oasp4j/images/MyImage.svg["alt-text", width="450", 
 ** If you link to a section, you simply use the section title in lower case with hyphens instead of spaces (e.g. "my-section"). Within the same wiki page you use +xref+ (e.g. +\xref:my-section[link title]+) and between wiki pages you use +link+ (e.g. +\link:guide-my-topic#my-section[link title]+).
 ** In case you want to reference the top-level section of a wiki page you need to use +link+ without a section reference (e.g. +\link:guide-my-topic[link title]+) and NOT +xref+ even if you place the link within the same wiki page.
 ** From wiki pages included in the generated documentation (all official parts such as guides) only link to other wiki pages that will also be part of the generated documentation. Otherwise we would produce dead links (e.g. when linking to +oasp-*+ pages from some guide).
+* For editing larger files and offline work we recommend to checkout the wiki with git and use http://www.asciidocfx.com/[AsciiDocFx] as editor.
 
 == Tooling
 Our DocGen tool is technically based on the following tools:

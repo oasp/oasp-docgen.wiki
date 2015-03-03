@@ -43,6 +43,8 @@ In order to make DocGen work properly we follow these guidelines:
 --------
 :toc:
 toc::[]
+:idprefix:
+:idseparator: -
 = Title
 
 Your content

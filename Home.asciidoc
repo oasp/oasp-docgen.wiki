@@ -75,6 +75,7 @@ image::http://oasp.github.io/oasp4j/images/MyImage.svg["alt-text", width="450", 
 ** In case you want to reference the top-level section of a wiki page you need to use +link+ without a section reference (e.g. +\link:guide-my-topic[link title]+) and NOT +xref+ even if you place the link within the same wiki page.
 ** From wiki pages included in the generated documentation (all official parts such as guides) only link to other wiki pages that will also be part of the generated documentation. Otherwise we would produce dead links (e.g. when linking to +oasp-*+ pages from some guide).
 * For editing larger files and offline work we recommend to checkout the wiki with git and use http://www.asciidocfx.com/[AsciiDocFx] as editor.
+* You need to ensure that the files use UTF-8 as encoding.
 
 == Tooling
 Our DocGen tool is technically based on the following tools:

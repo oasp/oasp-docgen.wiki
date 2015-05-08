@@ -92,3 +92,9 @@ Our DocGen tool is technically based on the following tools:
 This setup was inspired by https://github.com/spring-projects/spring-boot/tree/master/spring-boot-docs/[spring-boot-docs] and improved for link processing, etc.
 Feel free to get inspired here or copy the entire solution if you like it.
 Thanks to all authors of the actual tools and to spring-boot for making this great DocGen happen for the OASP.
+
+=== Editing asciidoc local with live preview
+
+. Checkout Wiki-Repo
+. Edit Asciidoc in Ultraedit, Notepad++ or whatever
+. Install Asciidoc Livepreview Plugin for https://addons.mozilla.org/fr/firefox/addon/asciidoctorjs-live-preview/[Firefox] or https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia[Chrome]

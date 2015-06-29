@@ -1,8 +1,9 @@
-:toc:
-toc::[]
 = Frequently Asked Questions
 
 Welcome to our FAQs.
+
+:toc:
+toc::[]
 
 == Build fails with invalid byte sequence in UTF-8
 In case you get a build error like this:

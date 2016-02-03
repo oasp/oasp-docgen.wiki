@@ -1,5 +1,6 @@
 :toc: macro
 toc::[]
+:numbered:
 :idprefix:
 :idseparator: -
 

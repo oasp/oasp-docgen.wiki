@@ -41,7 +41,7 @@ In order to make DocGen work properly we follow these guidelines:
 +
 [source,asciidoc]
 --------
-:toc:
+:toc: macro
 toc::[]
 :idprefix:
 :idseparator: -

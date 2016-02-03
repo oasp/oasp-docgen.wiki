@@ -11,3 +11,6 @@ This is a test page for ASCII-Doc features.
 [[sec1]]
 == Section with an ID different from its title
 Here is the section content
+
+=== SubSection
+This is a subsection.

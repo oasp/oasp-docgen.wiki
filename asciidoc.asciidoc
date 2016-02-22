@@ -29,3 +29,5 @@ Currently there is a workaround available to make links work on github however t
 https://github.com/jbake-org/jbake/issues/80#issuecomment-187151110
 
 However this is really just a workaround as the auto-anchors that you get if you hover a section title are still the broken ones.
+
+Here comes some more content to check that the anchor links are actually working as if the page content is too short you will not notice. So we need to have some boring text to fill the page. That will enforce the content to exceed the site so we will have a scrollbar and therefore the anchors are jumped in a way such that their heading is at the top of the page. 

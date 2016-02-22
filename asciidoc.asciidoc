@@ -1,4 +1,3 @@
-:library: Asciidoctor
 :toc: macro
 toc::[]
 :numbered:
@@ -9,6 +8,11 @@ toc::[]
 
 This is a test page for ASCII-Doc features.
 
+ifdef::env-github[]
+++++
+<a name="sec1"></a>
+++++
+endif::env-github[]
 [[sec1]]
 == Section with an ID different from its title
 Here is the section content.

@@ -99,5 +99,5 @@ You can checkout a github wiki as a git repository and edit it with an editor of
 * http://www.asciidocfx.com/[AsciiDocFx]
 * https://addons.mozilla.org/fr/firefox/addon/asciidoctorjs-live-preview/[Asciidoc Preview for Firefox]
 * https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia[Asciidoc Preview for Chrome]
-* https://atom.io/packages/asciidoc-preview[Asciidoc Preview for Atom]
+* https://atom.io/packages/asciidoc-preview[Asciidoc Preview for Atom] and https://atom.io/packages/language-asciidoc[Asciidoc language for Atom]
 * https://github.com/asciidoctor/brackets-asciidoc-preview[Asciidoc Preview for Brackets]

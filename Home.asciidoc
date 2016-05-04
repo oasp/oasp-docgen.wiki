@@ -97,6 +97,7 @@ Thanks to all authors of the actual tools and to spring-boot for making this gre
 You can checkout a github wiki as a git repository and edit it with an editor of your choice. For this we recommend the following tools:
 
 * http://www.asciidocfx.com/[AsciiDocFx]
-* https://addons.mozilla.org/fr/firefox/addon/asciidoctorjs-live-preview/[Asciidoc Livepreview Plugin for Firefox]
-* https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia[Asciidoc Livepreview Plugin for Chrome]
-* Alternatively use brackets-editor with asciidoc-plugin, see https://github.com/asciidoctor/brackets-asciidoc-preview
+* https://addons.mozilla.org/fr/firefox/addon/asciidoctorjs-live-preview/[Asciidoc Preview for Firefox]
+* https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia[Asciidoc Preview for Chrome]
+* https://atom.io/packages/asciidoc-preview[Asciidoc Preview for Atom]
+* https://github.com/asciidoctor/brackets-asciidoc-preview[Asciidoc Preview for Brackets]

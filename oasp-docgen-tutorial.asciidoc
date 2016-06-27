@@ -75,7 +75,7 @@ When we run OASP DocGen we can get some errors. We recommend a structure and som
 
 # Create a new Profile
 
-If you want to create a new profile with your own wiki, page and xls template, you can do it including the parameters in *oasp-docgen/pom.xml*. As you can see in the bottom of the file, you have the wikis defined as profiles, so if you want to create a new profile you need to add the next peace of code
+If you want to create a new profile with your own wiki, for don't need to include the parameters when you run the application, you can do it including the parameters on *oasp-docgen/pom.xml*. As you can see in the bottom of the file, you have the wikis defined as profiles, so, if you want to create a new profile, you need to add the next peace of code
 
 [source,xml]
 ---- 
@@ -94,8 +94,8 @@ If you want to create a new profile with your own wiki, page and xls template, y
 (...)
 ---- 
 
-* +MyWikiRepo+: This is the name of the wiki. So you need to have in the same folder of OASP DocGen a folder called *MyWikiRepo.wiki* and inside of this folder you need to have the wiki.
+* +MyWikiRepo+: This is the name of the wiki. So, you need to have in the same folder of OASP DocGen a folder called *MyWikiRepo.wiki* and inside of this folder you need to have the wiki.
 
-* +MyWikiPage+: This parameter represent a page of the wiki, so it's necessary that this page is include in the wiki. Define the structure we want to generate 
+* +MyWikiPage+: This parameter represent a page of the wiki, so it's necessary that this page is include in the wiki. This page define the structure of the pdf we want to generate 
 
-* +MyWiki-pdf.xsl+: The template that we want to use to generate the PDF
+* +MyWiki-pdf.xsl+: The name of the template that we want to use to generate the PDF. It need to be located in the folder *oasp-docgen\src\main\docbook\xsl*

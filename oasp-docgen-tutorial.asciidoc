@@ -75,7 +75,11 @@ When we run OASP DocGen we can get some errors. We recommend a structure and som
 
 # Create a new Profile
 
-If you want to create a new profile with your own wiki, for don't need to include the parameters when you run the application, you can do it including the parameters on *oasp-docgen/pom.xml*. As you can see in the bottom of the file, you have the wikis defined as profiles, so, if you want to create a new profile, you need to add the next peace of code
+If you want to create a new profile with your own wiki, for don't need to include the parameters when you run the application, you need to follow this simple steps.
+
+== Step 1: Create the profile
+
+First of all, we are going to create the new profile. We can do it including the parameters on *oasp-docgen/pom.xml*. As you can see in the bottom of the file, you have the wikis defined as profiles, so, if you want to create a new profile, .
 
 [source,xml]
 ---- 
@@ -99,3 +103,14 @@ If you want to create a new profile with your own wiki, for don't need to includ
 * +MyWikiPage+: This parameter represent a page of the wiki, so it's necessary that this page is include in the wiki. This page define the structure of the pdf we want to generate 
 
 * +MyWiki-pdf.xsl+: The name of the template that we want to use to generate the PDF. It need to be located in the folder *oasp-docgen\src\main\docbook\xsl*
+
+== Step 2: Run the new Profile
+
+To run the new profile, we need to package the application with Maven including as profile the id that we defined in the *pom.xml*. In this case "MyWiki".
+
+[source,bash]
+----
+mvn package -PMyWiki
+----
+
+Then you will find the result in +target/generated-docs/+.

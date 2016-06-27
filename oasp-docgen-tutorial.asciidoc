@@ -20,7 +20,27 @@ git clone https://github.com/oasp/oasp4j.wiki.git
 
 == Step 2 - Run OASP DocGen
 
-We have two ways to run OASP DocGen, we can use the defined profiles of the application (we can create new profile if we want) or include the parameters in the Maven 
+We have two ways to run OASP DocGen, we can use the defined profiles of the application (we can create new profile if we want) or include the parameters in the Maven manually
+
+== Maven Manually
+
+If we want to run the Maven application manually we need to take into account three parameters
+
+* +Drepo+: the name of the folder wiki repository, cloned into the same folder of OASP DocGen, without the final ".wiki" (oasp4j by default)
+* +Dpage+: The page where we have the structure that we want in the PDF (OASP4J by default)
+* +Doasp.pdf.customization+: The XSL template that we want to use to create the PDF (pdf.xsl by default)
+
+For example
+[source,bash]
+----
+package -Drepo=oasp4j -Dpage=OASP4J -Doasp.pdf.customization=pdf.xsl
+----
+
+As you can see, the example is the same that we have by default (*oasp4j* wiki). So, you can generate this wiki with the next command line
+[source,bash]
+----
+mvn package
+---- 
 
 == Using profile
 You can use one of the implemented profiles with the next command line:
@@ -53,3 +73,29 @@ Then you will find the result in +target/generated-docs/+.
 When we run OASP DocGen we can get some errors. We recommend a structure and some tips to try not get them. You can see it https://github.com/oasp/oasp-docgen/wiki/oasp-docgen-tutorial-wiki-structure-and-tips[here].
 =====
 
+# Create a new Profile
+
+If you want to create a new profile with your own wiki, page and xls template, you can do it including the parameters in *oasp-docgen/pom.xml*. As you can see in the bottom of the file, you have the wikis defined as profiles, so if you want to create a new profile you need to add the next peace of code
+
+[source,xml]
+---- 
+(...)
+<profiles>
+    (...)
+    <profile>
+      <id>MyWiki</id>
+      <properties>
+        <oasp.repo>MyWikiRepo</oasp.repo>
+        <oasp.wiki.page>MyWikiPage</oasp.wiki.page>
+        <oasp.pdf.customization>MyWiki-pdf.xsl</oasp.pdf.customization>
+      </properties>
+    </profile>
+</profiles>
+(...)
+---- 
+
+* +MyWikiRepo+: This is the name of the wiki. So you need to have in the same folder of OASP DocGen a folder called *MyWikiRepo.wiki* and inside of this folder you need to have the wiki.
+
+* +MyWikiPage+: This parameter represent a page of the wiki, so it's necessary that this page is include in the wiki. Define the structure we want to generate 
+
+* +MyWiki-pdf.xsl+: The template that we want to use to generate the PDF

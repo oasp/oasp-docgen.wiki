@@ -48,7 +48,7 @@ You can use one of the implemented profiles with the next command line:
 [source,bash]
 ----
 cd oasp-docgen
-mvn package -D<profile>
+mvn package -P<profile>
 ---- 
 
 Where profile is one of these:
@@ -63,7 +63,7 @@ For example
 [source,bash]
 ----
 cd oasp-docgen
-mvn package -Doasp4j-tutorial
+mvn package -Poasp4j-tutorial
 ---- 
 
 Then you will find the result in +target/generated-docs/+.

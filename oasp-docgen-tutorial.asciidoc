@@ -1,0 +1,55 @@
+= OASP DocGen Tutorial
+
+In this tutorial we are going to learn how we can generate a PDF documentation using OASP DocGen.
+
+== Step 1 - Clone DocGen and wiki
+
+First of all we need to clone, in the same folder, the DocGen project of the https://github.com/oasp/oasp-docgen[oasp-docgen repository] and the wiki you want to generate.
+
+Clone OASP DocGen
+[source,bash]
+----
+git clone https://github.com/oasp/oasp-docgen.git
+----
+
+And, for example, the https://github.com/oasp/oasp4j/wiki[OASP4J wiki]
+[source,bash]
+----
+git clone https://github.com/oasp/oasp4j.wiki.git
+----
+
+== Step 2 - Run OASP DocGen
+
+We have two ways to run OASP DocGen, we can use the defined profiles of the application (we can create new profile if we want) or include the parameters in the Maven 
+
+== Using profile
+You can use one of the implemented profiles with the next command line:
+
+[source,bash]
+----
+cd oasp-docgen
+mvn package -D<profile>
+---- 
+
+Where profile is one of these:
+
+* +oasp4j+ for https://github.com/oasp/oasp4j/wiki/oasp4j[OASP4J] (default if you omit the +-P+ option)
+* +oasp4j-tutorial+ for https://github.com/oasp/oasp4j/wiki/oasp4j-tutorial[OASP4J-Tutorial]
+* +oasp4js+ for https://github.com/oasp/oasp4js/wiki/oasp4js[OASP4JS]
+* +oasp4js-tutorial+ for https://github.com/oasp/oasp4js/wiki/oasp4js-tutorial[OASP4JS-Tutorial]
+* +oasp4j-ide+ for https://github.com/oasp/oasp4j-ide/wiki/oasp4j-ide[OASP4J-IDE] 
+
+For example
+[source,bash]
+----
+cd oasp-docgen
+mvn package -Doasp4j-tutorial
+---- 
+
+Then you will find the result in +target/generated-docs/+.
+
+[NOTE]
+=====
+When we run OASP DocGen we can get some errors. We recommend a structure and some tips to try not get them. You can see it https://github.com/oasp/oasp-docgen/wiki/oasp-docgen-tutorial-wiki-structure-and-tips[here].
+=====
+

@@ -54,7 +54,7 @@ Your content
 ** +coding-*+ is used for pages about general aspects to development and writing code.
 ** +guide-*+ is used for pages that act as a guide to a specific topic. It describes what to do and how to do it for that topic from the perspective of a developer.
 ** +alternative-*+ is used for pages that are not part of the suggested standard but are commonly used or popular alternatives to a proposed standard solution. Such page explains how to use such an alternative solution.
-** +architecutre+ is reserved for the architecture documentation.
+** +architecture+ is reserved for the architecture documentation.
 ** +introduction-*+ is used for pages that are part of the introduction into the OASP documentation (motivation and general goals).
 ** +oasp-*+ is used for pages that are about the OASP(4X) itself and will not be part of the official documentation.
 ** +tutorial-*+ is used for pages that are part of the tutorial (a separate and self-contained documentation).

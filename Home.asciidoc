@@ -60,7 +60,7 @@ Your content
 ** +tutorial-*+ is used for pages that are part of the tutorial (a separate and self-contained documentation).
 * To include images you need to follow this rules:
 ** The best choice for high quality rendering is +SVG+. As the wiki does not create mimetypes you have to 
-put the image on the http://oasp.github.io/[project homepage] - so for OASP4J technically https://github.com/oasp/oasp.github.io/tree/master/oasp4j/images[here] and for OASP4JS https://github.com/oasp/oasp.github.io/tree/master/oasp4js/images[here].
+put the image on the http://oasp.github.io/[project homepage] - so for OASP4J technically https://github.com/oasp/oasp.github.io/tree/master/oasp4j_content/images[here] and for OASP4JS https://github.com/oasp/oasp.github.io/tree/master/oasp4js_content/images[here].
 ** You have to set the size so it gets properly rendered in the PDF. The width value to make it fit properly on the PDF page is +450+:
 +
 [source,asciidoc]

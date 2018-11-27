@@ -94,7 +94,7 @@ Feel free to get inspired here or copy the entire solution if you like it.
 Thanks to all authors of the actual tools and to spring-boot for making this great DocGen happen for the OASP.
 
 === Editing asciidoc local with live preview
-You can checkout a github wiki as a git repository (git clone "https://github.com/user/repository.wiki.git") and edit it with an editor of your choice. For this we recommend the following tools:
+You can checkout a github wiki as a git repository ( "git clone https://github.com/user/repository.wiki.git" ) and edit it with an editor of your choice. For this we recommend the following tools:
 
 * http://www.asciidocfx.com/[AsciiDocFx]
 * https://addons.mozilla.org/fr/firefox/addon/asciidoctorjs-live-preview/[Asciidoc Preview for Firefox]
